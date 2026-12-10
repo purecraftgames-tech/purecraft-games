@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureCraft Games — 100% Zero-Ad Tactile Puzzle Games</title>
+  <style>
+    :root {
+      --bg: #f5f2ea;
+      --card: #ffffff;
+      --text: #1b1e26;
+      --muted: #626877;
+      --accent: #3b5bff;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 18px 72px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #fbf9f4 0%, var(--bg) 75%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; }
+    .hero {
+      text-align: center;
+      padding: 36px 24px 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: 0 14px 36px rgba(24, 28, 40, 0.05);
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(59, 91, 255, 0.1);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 38px; margin: 14px 0 10px; letter-spacing: -0.03em; }
+    .sub { color: var(--muted); font-size: 17px; max-width: 580px; margin: 0 auto 24px; }
+    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-ghost { background: #f2efe7; color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 10px 24px rgba(24, 28, 40, 0.04);
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0d9488;
+      background: #ccfbf1;
+      padding: 4px 10px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 20px; letter-spacing: -0.01em; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="pill">PureCraft Games • Android Studio</span>
+      <h1>Handcrafted, 100% Zero-Ad Puzzles.</h1>
+      <p class="sub">Silky 120Hz tactile craft, offline forever, zero pop-up ads, and zero personal data collection.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy-policy.html">Privacy Policy</a>
+        <a class="btn btn-ghost" href="mailto:purecraftgames@gmail.com">Contact Support</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <span class="tag">Flagship • 2D &amp; 3D</span>
+        <h2>Arrow Escape</h2>
+        <p>Untangle 2D iconic shapes, 200+ Daily Legendaries, solid OpenGL 3D ceramic cubes with 90° edge wraps, and a Draw-Your-Own Maze Studio.</p>
+      </article>
+      <article class="card">
+        <span class="tag">120Hz Spring Physics</span>
+        <h2>Prism Jam</h2>
+        <p>Buttery-smooth color block sliding across spacious tall boards with Rainbow Wildcards, Golden Keys, Prism Hammer, and Par-Move Crowns.</p>
+      </article>
+      <article class="card">
+        <span class="tag">ASMR Water Sort</span>
+        <h2>Liquid Zen</h2>
+        <p>Calming 120fps crystal test-tube sorting with procedural ASMR pouring audio, Corked Tubes, Mystery layers, and 12 collectible elixirs.</p>
+      </article>
+      <article class="card">
+        <span class="tag">10×20 Classic Reborn</span>
+        <h2>Pure Blocks</h2>
+        <p>Crisp falling-block arcade with 120Hz glide, Laser Row Blaster, authentic T-Spins, 2-Min Blitz, 40-Line Sprint, and Gem Cascade.</p>
+      </article>
+    </section>
+
+    <footer>
+      &copy; 2026 PureCraft Games &nbsp;•&nbsp;
+      <a href="./privacy-policy.html">Privacy Policy</a> &nbsp;•&nbsp;
+      <a href="mailto:purecraftgames@gmail.com">purecraftgames@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
