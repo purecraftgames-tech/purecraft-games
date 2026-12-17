@@ -1,0 +1,22 @@
+{
+  "com.purecraft.arrowescape": {
+    "versionCode": 22,
+    "versionName": "1.1.3",
+    "notes": "In-app Update Alert + PureCraft Studio UI, Trophy Vault & 3D Porcelain Cubes!"
+  },
+  "com.purecraft.pureblocks": {
+    "versionCode": 10,
+    "versionName": "1.1.3",
+    "notes": "In-app Update Alert + Fair 4-Undo HUD & balanced Victory/Game Over buttons!"
+  },
+  "com.purecraft.liquidzen": {
+    "versionCode": 8,
+    "versionName": "1.1.3",
+    "notes": "In-app Update Alert + Android 15 safe-area HUD & Fair 4-Undo cap!"
+  },
+  "com.purecraft.prismjam": {
+    "versionCode": 9,
+    "versionName": "1.1.3",
+    "notes": "In-app Update Alert + Calm silky audio, safe-area HUD & Fair 4-Undo cap!"
+  }
+}
