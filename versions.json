@@ -1,22 +1,22 @@
 {
   "com.purecraft.arrowescape": {
-    "versionCode": 24,
-    "versionName": "1.3.0",
-    "notes": "Global Leaderboard & Automatic Cloud Save via Google Play Games!"
+    "versionCode": 25,
+    "versionName": "1.4.0",
+    "notes": "Stylish Frosted HUD, Viral Emoji Scorecard Share, Weekly Streak Freeze & Smart Rating Shield!"
   },
   "com.purecraft.pureblocks": {
-    "versionCode": 12,
-    "versionName": "1.3.0",
-    "notes": "Global High Score Leaderboard & Automatic Cloud Save via Google Play Games!"
+    "versionCode": 13,
+    "versionName": "1.4.0",
+    "notes": "ASMR Combo Micro-Shake, Smart Forgiving Spawner, Frosted HUD & Viral Scorecard Share!"
   },
   "com.purecraft.liquidzen": {
-    "versionCode": 13,
-    "versionName": "1.5.0",
-    "notes": "57 unique HD 3D Crystal Vessels, realistic seated 3D cork, Global Leaderboard & Cloud Save!"
+    "versionCode": 14,
+    "versionName": "1.6.0",
+    "notes": "Mystery Color Fix, 57-Vessel 3D Crystal Gallery, Color-Blind Symbols, Level-1 Guide & Viral Share!"
   },
   "com.purecraft.prismjam": {
-    "versionCode": 11,
-    "versionName": "1.3.0",
-    "notes": "Global Leaderboard & Automatic Cloud Save via Google Play Games!"
+    "versionCode": 12,
+    "versionName": "1.4.0",
+    "notes": "Stylish Frosted HUD, Viral Emoji Scorecard Share, Weekly Streak Freeze & Smart Rating Shield!"
   }
 }
