@@ -1,22 +1,22 @@
 {
   "com.purecraft.arrowescape": {
-    "versionCode": 23,
-    "versionName": "1.2.0",
-    "notes": "Official Google Play Billing 8.0.0 (Pro Pass, Gold Patron & Restore Purchases) + About PureCraft Games version checker!"
+    "versionCode": 24,
+    "versionName": "1.3.0",
+    "notes": "Global Leaderboard & Automatic Cloud Save via Google Play Games!"
   },
   "com.purecraft.pureblocks": {
-    "versionCode": 11,
-    "versionName": "1.2.0",
-    "notes": "Official Google Play Billing 8.0.0 (Pro Pass, Gold Patron & Restore Purchases) + About PureCraft Games version checker!"
+    "versionCode": 12,
+    "versionName": "1.3.0",
+    "notes": "Global High Score Leaderboard & Automatic Cloud Save via Google Play Games!"
   },
   "com.purecraft.liquidzen": {
-    "versionCode": 9,
-    "versionName": "1.2.0",
-    "notes": "Official Google Play Billing 8.0.0 (Pro Pass, Gold Patron & Restore Purchases) + About PureCraft Games version checker!"
+    "versionCode": 13,
+    "versionName": "1.5.0",
+    "notes": "57 unique HD 3D Crystal Vessels, realistic seated 3D cork, Global Leaderboard & Cloud Save!"
   },
   "com.purecraft.prismjam": {
-    "versionCode": 10,
-    "versionName": "1.2.0",
-    "notes": "Official Google Play Billing 8.0.0 (Pro Pass, Gold Patron & Restore Purchases) + About PureCraft Games version checker!"
+    "versionCode": 11,
+    "versionName": "1.3.0",
+    "notes": "Global Leaderboard & Automatic Cloud Save via Google Play Games!"
   }
 }
