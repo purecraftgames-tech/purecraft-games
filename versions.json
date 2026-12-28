@@ -1,22 +1,22 @@
 {
   "com.purecraft.arrowescape": {
-    "versionCode": 26,
-    "versionName": "1.5.0",
-    "notes": "Zen Coins Economy, Star Treasure Chest & Arrow Skin Boutique (2 Free + 3 Level-Gated Skins)!"
+    "versionCode": 27,
+    "versionName": "1.6.0",
+    "notes": "In-Game Zen Coin Store, 7-Day Daily Login Rewards & Coin Heart Revives!"
   },
   "com.purecraft.pureblocks": {
-    "versionCode": 14,
-    "versionName": "1.5.0",
-    "notes": "Ghost Line-Clear Golden Preview, Zen Coins, Star Chest & Block Skin Boutique!"
+    "versionCode": 15,
+    "versionName": "1.6.0",
+    "notes": "In-Game Zen Coin Store, 7-Day Daily Login Rewards & Block Skin Boutique!"
   },
   "com.purecraft.liquidzen": {
-    "versionCode": 15,
-    "versionName": "1.7.0",
-    "notes": "12 Cute Elemental Spirit 3D Vessels (69 total!), 7 Luxury 3D Bottles, Exact-Shape Halos & Zen Coins!"
+    "versionCode": 16,
+    "versionName": "1.8.0",
+    "notes": "Consumable Zen Coin Packs Store, 7-Day Daily Login Rewards & 69 HD 3D Vessels!"
   },
   "com.purecraft.prismjam": {
-    "versionCode": 13,
-    "versionName": "1.5.0",
-    "notes": "Zen Coins Economy, Star Treasure Chest, Per-Level Smart Hints & Mid-Game Coin Boosters!"
+    "versionCode": 14,
+    "versionName": "1.6.0",
+    "notes": "In-Game Prism Coin Store, 7-Day Daily Login Rewards & Smart Hint Boosters!"
   }
 }
