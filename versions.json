@@ -18,5 +18,10 @@
     "versionCode": 14,
     "versionName": "1.6.0",
     "notes": "In-Game Prism Coin Store, 7-Day Daily Login Rewards & Smart Hint Boosters!"
+  },
+  "com.purecraft.sike": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "notes": "Launch Release! 25 Chapters, 8 3D Biomes (incl. Desert Sandstorms), 5 Bosses, Chaos Roulette & 13 Skins!"
   }
 }
